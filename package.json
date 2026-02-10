@@ -1,6 +1,6 @@
 {
   "name": "docker-enforce",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Enforces Docker-first development policy by intercepting host commands",
   "type": "module",
   "main": "./scripts/enforce.ts",
