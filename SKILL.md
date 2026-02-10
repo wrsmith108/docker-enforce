@@ -86,13 +86,13 @@ The skill automatically intercepts commands when configured. No manual invocatio
 
 ```bash
 # Check if a command would be blocked
-~/.claude/skills/docker-enforce/scripts/enforce.sh check "npm install express"
+scripts/enforce.sh check "npm install express"
 
 # Validate container is running
-~/.claude/skills/docker-enforce/scripts/enforce.sh validate
+scripts/enforce.sh validate
 
 # Get transformed command
-~/.claude/skills/docker-enforce/scripts/enforce.sh transform "npm install express"
+scripts/enforce.sh transform "npm install express"
 ```
 
 ## Examples
